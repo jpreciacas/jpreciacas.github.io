@@ -1,5 +1,10 @@
 /* css styles */
 
+/* Navigation bar background color */
+.navbar {
+  background-color: #0B1F40 !important;
+}
+
 /* Open navbar dropdowns on hover on desktop */
 @media (hover: hover) and (pointer: fine) {
   .navbar .dropdown:hover > .dropdown-menu {
@@ -9,4 +14,15 @@
   .navbar .dropdown > .dropdown-menu {
     margin-top: 0;
   }
+}
+
+/* Navigation bar text color */
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #FFFFFF !important;
+}
+
+/* Navigation bar hover color */
+.navbar .nav-link:hover {
+  color: #B8C9E8 !important;
 }
