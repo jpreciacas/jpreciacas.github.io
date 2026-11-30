@@ -19,15 +19,15 @@ website:
           - text: Overview
             href: research/index.qmd
           - text: Sustainable Asphalt Materials
-            href: research/area1.qmd
+            href: research/index.qmd#recycling-and-material-sustainability
           - text: Multiscale Mechanics
-            href: research/area2.qmd
+            href: research/index.qmd#multiscale-mechanics-of-asphalt-materials
           - text: Environmental Effects on Pavements
-            href: research/area3.qmd
-          - text: Functional Pavement Performance
-            href: research/area4.qmd
+            href: research/index.qmd#environmental-effects-on-pavement-performance
+          - text: Pavement Smoothness and Ride Quality
+            href: research/index.qmd#pavement-smoothness-and-ride-quality
           - text: Advacing ME Airfield Pavement Design
-            href: research/area5.qmd
+            href: research/index.qmd#advancing-airfield-pavement-mechanics-and-design
       - href: service.qmd
         text: Service
       - href: contact.qmd

@@ -1,5 +1,6 @@
 ---
 title: "Jaime Preciado"
+toc: false
 about:
   template: jolla
   image: images/avatar_casual.jpg
@@ -7,6 +8,10 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/japreca/
+      
+format:
+    html:
+      theme: default
 ---
 
 *Research Civil Engineer*
